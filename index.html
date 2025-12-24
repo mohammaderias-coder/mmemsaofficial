@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMEMSA | Medicre Mengo ECUREI Muslim Students Association</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #1b5e20;
+            --secondary-blue: #0277bd;
+            --soft-white: #f9fbf9;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--soft-white);
+            scroll-behavior: smooth;
+        }
+        .arabic-font {
+            font-family: 'Amiri', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(27, 94, 32, 0.85), rgba(2, 119, 189, 0.7)), url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        section { padding: 80px 0; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav shadow-sm border-b border-green-100">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-green-700 p-2 rounded-full text-white">
+                    <i data-lucide="heart-pulse"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-green-800 text-xl leading-none">MMEMSA</h1>
+                    <p class="text-[10px] text-blue-600 font-semibold uppercase tracking-wider">Service to Humanity</p>
+                </div>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex space-x-6 text-sm font-medium text-gray-700">
+                <a href="#home" class="hover:text-green-700 transition">Home</a>
+                <a href="#about" class="hover:text-green-700 transition">About</a>
+                <a href="#institutions" class="hover:text-green-700 transition">Institutions</a>
+                <a href="#leadership" class="hover:text-green-700 transition">Leadership</a>
+                <a href="#activities" class="hover:text-green-700 transition">Programs</a>
+                <a href="#gallery" class="hover:text-green-700 transition">Gallery</a>
+                <a href="#contact" class="hover:text-green-700 transition">Contact</a>
+            </div>
+
+            <a href="https://wa.me/256788230472" class="bg-green-600 text-white px-5 py-2 rounded-full text-sm font-bold flex items-center hover:bg-green-700 transition">
+                <i data-lucide="message-circle" class="w-4 h-4 mr-2"></i> Join Us
+            </a>
+        </div>
+    </nav>
+
+    <!-- 1. Home Page / Hero -->
+    <header id="home" class="min-h-screen hero-gradient flex items-center pt-20">
+        <div class="container mx-auto px-4 text-center text-white fade-in">
+            <h2 class="text-lg md:text-2xl font-semibold mb-2 text-green-100">Assalam Alaikum</h2>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 max-w-4xl mx-auto leading-tight">
+                Medicre Mengo ECUREI Muslim Students Association
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 font-light italic text-blue-50">"Unity, Leadership, and Excellence in Medical Service"</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="https://wa.me/256788230472" class="bg-white text-green-800 px-8 py-4 rounded-lg font-bold hover:bg-green-50 transition flex items-center justify-center">
+                    Join MMEMSA <i data-lucide="user-plus" class="ml-2 w-5 h-5"></i>
+                </a>
+                <a href="#activities" class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold hover:bg-white hover:text-green-800 transition flex items-center justify-center">
+                    View Activities <i data-lucide="calendar" class="ml-2 w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quick Stats/Highlights -->
+    <div class="container mx-auto px-4 -mt-16 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-green-600 card-hover text-center">
+                <div class="text-green-600 mb-4 flex justify-center"><i data-lucide="stethoscope" class="w-12 h-12"></i></div>
+                <h3 class="text-xl font-bold mb-2">Medical Camps</h3>
+                <p class="text-gray-600">Bringing professional healthcare and surgical camps to underserved communities.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-blue-600 card-hover text-center">
+                <div class="text-blue-600 mb-4 flex justify-center"><i data-lucide="hand-heart" class="w-12 h-12"></i></div>
+                <h3 class="text-xl font-bold mb-2">Charity Outreach</h3>
+                <p class="text-gray-600">Supporting the needy through donations, visitations, and humanitarian service.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-yellow-500 card-hover text-center">
+                <div class="text-yellow-500 mb-4 flex justify-center"><i data-lucide="book-open" class="w-12 h-12"></i></div>
+                <h3 class="text-xl font-bold mb-2">Islamic Da'wah</h3>
+                <p class="text-gray-600">Regular seminars, halaqahs, and conferences to strengthen our Iman.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. About MMEMSA -->
+    <section id="about" class="bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1523240715632-d9818817a3a6?auto=format&fit=crop&q=80&w=1000" alt="Students" class="rounded-2xl shadow-2xl mb-6">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=500" alt="Event" class="rounded-xl shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1491433594434-901f21312012?auto=format&fit=crop&q=80&w=500" alt="Islamic" class="rounded-xl shadow-lg">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <span class="text-green-600 font-bold uppercase tracking-widest text-sm">Our Foundation</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-6">Rooted in Faith, Excellence in Care</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        MMEMSA is a unified body of Muslim students from three leading medical institutions in Uganda. Founded on the teachings of the Holy Qur’an and the Sunnah of Prophet Muhammad (PBUH), we strive to bridge the gap between medical professionalism and Islamic values.
+                    </p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-lg text-green-700 mr-4"><i data-lucide="target" class="w-5 h-5"></i></div>
+                            <div>
+                                <h4 class="font-bold">Our Mission</h4>
+                                <p class="text-sm text-gray-600">To nurture competent Muslim health professionals dedicated to serving Allah and humanity through ethics and excellence.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-lg text-blue-700 mr-4"><i data-lucide="eye" class="w-5 h-5"></i></div>
+                            <div>
+                                <h4 class="font-bold">Our Vision</h4>
+                                <p class="text-sm text-gray-600">A leading association producing morally upright medical leaders who transform global healthcare through Islamic principles.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-gray-50 border-l-4 border-green-600 italic text-gray-700">
+                        "Whoever saves a life, it is as if he had saved mankind entirely." - Al-Ma'idah 32
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Institutions Page -->
+    <section id="institutions" class="bg-green-50">
+        <div class="container mx-auto px-4 text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900">Partner Institutions</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto mt-4">MMEMSA proudly represents the Muslim student body across these three major medical centers of excellence.</p>
+        </div>
+        <div class="container mx-auto px-4 space-y-12">
+            <!-- Medicare -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg flex flex-col md:flex-row border border-green-100">
+                <div class="md:w-1/3">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800" class="h-full w-full object-cover" alt="Medicare">
+                </div>
+                <div class="md:w-2/3 p-8">
+                    <h3 class="text-2xl font-bold text-green-800 mb-2">Medicare Health Professionals College</h3>
+                    <p class="text-blue-600 font-semibold mb-4 flex items-center"><i data-lucide="map-pin" class="w-4 h-4 mr-2"></i> Kampala, Uganda</p>
+                    <p class="text-gray-600 mb-4">A hub for practical medical training. MMEMSA at Medicare organizes regular morning dars and skills-sharing sessions between clinical year students and freshmen.</p>
+                    <div class="bg-green-50 p-4 rounded-lg">
+                        <span class="font-bold text-green-700">Role:</span> Coordination of primary health outreach and clinical skill workshops.
+                    </div>
+                </div>
+            </div>
+            <!-- Mengo -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg flex flex-col md:flex-row-reverse border border-green-100">
+                <div class="md:w-1/3">
+                    <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=800" class="h-full w-full object-cover" alt="Mengo">
+                </div>
+                <div class="md:w-2/3 p-8">
+                    <h3 class="text-2xl font-bold text-green-800 mb-2">Mengo Hospital Training School</h3>
+                    <p class="text-blue-600 font-semibold mb-4 flex items-center"><i data-lucide="map-pin" class="w-4 h-4 mr-2"></i> Namirembe Hill, Kampala</p>
+                    <p class="text-gray-600 mb-4">Located within the historic Mengo Hospital, this branch focuses on bedside ethics and Islamic counseling in nursing and midwifery.</p>
+                    <div class="bg-green-50 p-4 rounded-lg">
+                        <span class="font-bold text-green-700">Role:</span> Hospital visitation (Ziyarat) programs and spiritual patient care.
+                    </div>
+                </div>
+            </div>
+            <!-- ECUREI -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg flex flex-col md:flex-row border border-green-100">
+                <div class="md:w-1/3">
+                    <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&q=80&w=800" class="h-full w-full object-cover" alt="ECUREI">
+                </div>
+                <div class="md:w-2/3 p-8">
+                    <h3 class="text-2xl font-bold text-green-800 mb-2">Ernest Cook University (ECUREI)</h3>
+                    <p class="text-blue-600 font-semibold mb-4 flex items-center"><i data-lucide="map-pin" class="w-4 h-4 mr-2"></i> Mengo, Kampala</p>
+                    <p class="text-gray-600 mb-4">A leader in imaging and medical technology education. MMEMSA here facilitates academic research centered on Islamic medical jurisprudence.</p>
+                    <div class="bg-green-50 p-4 rounded-lg">
+                        <span class="font-bold text-green-700">Role:</span> Organizing medical symposiums and technical research forums.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Leadership & Executive -->
+    <section id="leadership" class="bg-white">
+        <div class="container mx-auto px-4 text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900">MMEMSA Executive Cabinet</h2>
+            <p class="text-gray-600 mt-4">The dedicated leaders serving the 2024/2025 academic year.</p>
+        </div>
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6" id="leadership-grid">
+                <!-- 15 Leadership Members Placeholder Generation -->
+                <script>
+                    const leaders = [
+                        { name: "Br. Erias Mohammad", pos: "Chairman" },
+                        { name: "Sr. Sumayyah", pos: "Vice Chairperson" },
+                        { name: "Br. Abdul-Rahman", pos: "General Secretary" },
+                        { name: "Sr. Fatimah", pos: "Treasurer" },
+                        { name: "Br. Umar", pos: "Dawah Coordinator" },
+                        { name: "Sr. Khadijah", pos: "Publicity Secretary" },
+                        { name: "Br. Yusuf", pos: "Medical Camp Coordinator" },
+                        { name: "Sr. Maryam", pos: "Welfare Head" },
+                        { name: "Br. Isma", pos: "Medicare Representative" },
+                        { name: "Sr. Aisha", pos: "Mengo Representative" },
+                        { name: "Br. Zaid", pos: "ECUREI Representative" },
+                        { name: "Sr. Hawa", pos: "Academics Coordinator" },
+                        { name: "Br. Musa", pos: "Project Manager" },
+                        { name: "Sr. Zainab", pos: "Women Affairs" },
+                        { name: "Br. Ali", pos: "Chief Mobilizer" }
+                    ];
+                    
+                    document.write(leaders.map((l, i) => `
+                        <div class="bg-gray-50 p-4 rounded-2xl text-center border border-gray-100 card-hover shadow-sm">
+                            <div class="w-24 h-24 mx-auto bg-green-200 rounded-full mb-4 flex items-center justify-center text-green-700 font-bold text-xl overflow-hidden">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=${l.name}" alt="${l.name}">
+                            </div>
+                            <h4 class="font-bold text-gray-900 leading-tight">${l.name}</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 uppercase">${l.pos}</p>
+                        </div>
+                    `).join(''));
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Activities & Programs -->
+    <section id="activities" class="bg-gray-50">
+        <div class="container mx-auto px-4 text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-900">Our Signature Programs</h2>
+            <p class="text-gray-600 mt-4">Blending professional growth with spiritual enrichment.</p>
+        </div>
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Activity 1 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md group">
+                <div class="relative h-48">
+                    <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover transition transform group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                        <button class="bg-white text-green-700 px-4 py-2 rounded-full font-bold">Details</button>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Medical & Surgical Camps</h3>
+                    <p class="text-gray-600 text-sm mb-4">Annual massive health drives providing free surgeries, dental checkups, and general medicine to rural communities.</p>
+                    <div class="flex items-center text-xs font-bold text-green-600">
+                        <i data-lucide="calendar" class="w-4 h-4 mr-1"></i> ANNUAL EVENT
+                    </div>
+                </div>
+            </div>
+            <!-- Activity 2 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md group">
+                <div class="relative h-48">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover transition transform group-hover:scale-110">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Charity Outreach</h3>
+                    <p class="text-gray-600 text-sm mb-4">Visiting orphanages, providing basic needs, and supporting low-income patients in hospital wards with essentials.</p>
+                    <div class="flex items-center text-xs font-bold text-blue-600">
+                        <i data-lucide="heart" class="w-4 h-4 mr-1"></i> SEMI-ANNUAL
+                    </div>
+                </div>
+            </div>
+            <!-- Activity 3 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md group">
+                <div class="relative h-48">
+                    <img src="https://images.unsplash.com/photo-1590076247563-7ee7132a59e4?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover transition transform group-hover:scale-110">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Weekly Halaqahs</h3>
+                    <p class="text-gray-600 text-sm mb-4">Regular spiritual circles discussing the Fiqh of medicine and building a strong Muslim character.</p>
+                    <div class="flex items-center text-xs font-bold text-orange-600">
+                        <i data-lucide="clock" class="w-4 h-4 mr-1"></i> EVERY THURSDAY
+                    </div>
+                </div>
+            </div>
+            <!-- Activity 4 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md group">
+                <div class="relative h-48">
+                    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover transition transform group-hover:scale-110">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Ramadan Iftar & Zakah</h3>
+                    <p class="text-gray-600 text-sm mb-4">Unity Iftars and distribution of food items to the community during the holy month of Ramadan.</p>
+                    <div class="flex items-center text-xs font-bold text-purple-600">
+                        <i data-lucide="moon" class="w-4 h-4 mr-1"></i> RAMADAN SEASON
+                    </div>
+                </div>
+            </div>
+            <!-- Activity 5 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md group">
+                <div class="relative h-48">
+                    <img src="https://images.unsplash.com/photo-1475721027785-f74dea327912?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover transition transform group-hover:scale-110">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Annual Conference</h3>
+                    <p class="text-gray-600 text-sm mb-4">A national gathering of Muslim medical students featuring guest scholars and expert medical professionals.</p>
+                    <div class="flex items-center text-xs font-bold text-red-600">
+                        <i data-lucide="users" class="w-4 h-4 mr-1"></i> GRAND EVENT
+                    </div>
+                </div>
+            </div>
+            <!-- Activity 6 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md group">
+                <div class="relative h-48">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2959213?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover transition transform group-hover:scale-110">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Monthly Seminars</h3>
+                    <p class="text-gray-600 text-sm mb-4">Focus sessions on contemporary medical challenges from an Islamic perspective.</p>
+                    <div class="flex items-center text-xs font-bold text-gray-600">
+                        <i data-lucide="video" class="w-4 h-4 mr-1"></i> MONTHLY
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Upcoming Events & Donation -->
+    <section class="bg-green-700 text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row justify-between items-center mb-12">
+                <div class="text-center lg:text-left mb-8 lg:mb-0">
+                    <h2 class="text-3xl font-bold">Upcoming Events</h2>
+                    <p class="text-green-100">Don't miss out on our upcoming programs. Be part of the journey.</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center">
+                    <p class="text-sm font-bold uppercase tracking-widest mb-2">Support MMEMSA Events</p>
+                    <p class="text-lg mb-4">Contribute <span class="text-yellow-400 font-bold">50,000 UGX</span> per event to help us serve.</p>
+                    <a href="https://wa.me/256788230472" class="bg-yellow-400 text-green-900 px-6 py-3 rounded-full font-bold hover:bg-yellow-300 transition inline-flex items-center">
+                        <i data-lucide="hand-coins" class="mr-2 w-5 h-5"></i> Contribute Now
+                    </a>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Event 1 -->
+                <div class="bg-white text-gray-900 rounded-xl overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=500" class="h-40 w-full object-cover">
+                    <div class="p-4">
+                        <span class="text-[10px] font-bold bg-green-100 text-green-700 px-2 py-1 rounded">MARCH 2025</span>
+                        <h4 class="font-bold mt-2">Nakasongola Medical Camp</h4>
+                        <p class="text-xs text-gray-500 mt-2">Free surgical and clinical health drive.</p>
+                    </div>
+                </div>
+                <!-- Event 2 -->
+                <div class="bg-white text-gray-900 rounded-xl overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1504159506876-f8338247a14a?auto=format&fit=crop&q=80&w=500" class="h-40 w-full object-cover">
+                    <div class="p-4">
+                        <span class="text-[10px] font-bold bg-blue-100 text-blue-700 px-2 py-1 rounded">APRIL 2025</span>
+                        <h4 class="font-bold mt-2">Ramadan Grand Iftar</h4>
+                        <p class="text-xs text-gray-500 mt-2">Unity dinner for all medical institutions.</p>
+                    </div>
+                </div>
+                <!-- Event 3 -->
+                <div class="bg-white text-gray-900 rounded-xl overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1491433594434-901f21312012?auto=format&fit=crop&q=80&w=500" class="h-40 w-full object-cover">
+                    <div class="p-4">
+                        <span class="text-[10px] font-bold bg-orange-100 text-orange-700 px-2 py-1 rounded">MAY 2025</span>
+                        <h4 class="font-bold mt-2">Halaqah Weekend</h4>
+                        <p class="text-xs text-gray-500 mt-2">Spiritual retreat at Busabaala Beach.</p>
+                    </div>
+                </div>
+                <!-- Event 4 -->
+                <div class="bg-white text-gray-900 rounded-xl overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&q=80&w=500" class="h-40 w-full object-cover">
+                    <div class="p-4">
+                        <span class="text-[10px] font-bold bg-purple-100 text-purple-700 px-2 py-1 rounded">JUNE 2025</span>
+                        <h4 class="font-bold mt-2">Graduation Dars</h4>
+                        <p class="text-xs text-gray-500 mt-2">Honoring our final year medical students.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Gallery -->
+    <section id="gallery" class="bg-white">
+        <div class="container mx-auto px-4 text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900">Life at MMEMSA</h2>
+            <p class="text-gray-600 mt-4">Capturing moments of service and brotherhood.</p>
+        </div>
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="space-y-4">
+                    <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=500" class="rounded-xl hover:opacity-90 transition cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=500" class="rounded-xl hover:opacity-90 transition cursor-pointer">
+                </div>
+                <div class="space-y-4">
+                    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&q=80&w=500" class="rounded-xl hover:opacity-90 transition cursor-pointer h-64 object-cover">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2959213?auto=format&fit=crop&q=80&w=500" class="rounded-xl hover:opacity-90 transition cursor-pointer">
+                </div>
+                <div class="space-y-4">
+                    <img src="https://images.unsplash.com/photo-1579154235602-44373dbef441?auto=format&fit=crop&q=80&w=500" class="rounded-xl hover:opacity-90 transition cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&q=80&w=500" class="rounded-xl hover:opacity-90 transition cursor-pointer h-64 object-cover">
+                </div>
+                <div class="space-y-4">
+                    <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&q=80&w=500" class="rounded-xl hover:opacity-90 transition cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1504813184591-01592fd03cfd?auto=format&fit=crop&q=80&w=500" class="rounded-xl hover:opacity-90 transition cursor-pointer">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. News & Announcements -->
+    <section class="bg-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-2xl font-bold">Latest News</h2>
+                <a href="#" class="text-blue-600 font-bold text-sm">View All Notice <i data-lucide="arrow-right" class="inline w-4 h-4"></i></a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-4 rounded-xl flex items-center space-x-4 shadow-sm border border-blue-100">
+                    <div class="bg-blue-100 p-4 rounded-lg text-blue-700">
+                        <i data-lucide="megaphone"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">Constitutional Review Meeting</h4>
+                        <p class="text-xs text-gray-500">Scheduled for Saturday, 15th Feb 2025 at ECUREI Hall.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl flex items-center space-x-4 shadow-sm border border-blue-100">
+                    <div class="bg-green-100 p-4 rounded-lg text-green-700">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">Excellence Awards Nominations</h4>
+                        <p class="text-xs text-gray-500">Nominate your favorite clinical leader for the MMEMSA Awards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Contact Page -->
+    <section id="contact" class="bg-white">
+        <div class="container mx-auto px-4">
+            <div class="bg-green-900 rounded-3xl overflow-hidden text-white shadow-2xl flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 p-12 bg-green-800">
+                    <h2 class="text-3xl font-bold mb-6">Get in Touch</h2>
+                    <p class="text-green-100 mb-8 leading-relaxed">Have a question? Interested in partnering with us for a medical camp? Reach out to our team.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-green-700 p-3 rounded-full"><i data-lucide="mail"></i></div>
+                            <div>
+                                <p class="text-xs text-green-300">Email Address</p>
+                                <p class="font-bold">mohammaderias@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-green-700 p-3 rounded-full"><i data-lucide="phone"></i></div>
+                            <div>
+                                <p class="text-xs text-green-300">Phone / WhatsApp</p>
+                                <p class="font-bold">+256 788 230472</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-green-700 p-3 rounded-full"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <p class="text-xs text-green-300">Headquarters</p>
+                                <p class="font-bold">Mengo, Kampala - Uganda</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 flex space-x-4">
+                        <a href="https://wa.me/256788230472" class="bg-white/10 p-3 rounded-full hover:bg-white/20 transition"><i data-lucide="facebook"></i></a>
+                        <a href="https://wa.me/256788230472" class="bg-white/10 p-3 rounded-full hover:bg-white/20 transition"><i data-lucide="twitter"></i></a>
+                        <a href="https://wa.me/256788230472" class="bg-white/10 p-3 rounded-full hover:bg-white/20 transition"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 p-12 bg-white text-gray-900">
+                    <form onsubmit="event.preventDefault(); alert('Message sent successfully!');" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold mb-1 uppercase text-gray-500">Full Name</label>
+                                <input type="text" placeholder="Your name" class="w-full bg-gray-100 border-none rounded-lg p-3 focus:ring-2 focus:ring-green-600 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold mb-1 uppercase text-gray-500">Email</label>
+                                <input type="email" placeholder="Email address" class="w-full bg-gray-100 border-none rounded-lg p-3 focus:ring-2 focus:ring-green-600 outline-none">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold mb-1 uppercase text-gray-500">Subject</label>
+                            <input type="text" placeholder="Inquiry" class="w-full bg-gray-100 border-none rounded-lg p-3 focus:ring-2 focus:ring-green-600 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold mb-1 uppercase text-gray-500">Message</label>
+                            <textarea rows="4" placeholder="How can we help you?" class="w-full bg-gray-100 border-none rounded-lg p-3 focus:ring-2 focus:ring-green-600 outline-none"></textarea>
+                        </div>
+                        <button class="w-full bg-green-700 text-white font-bold py-4 rounded-xl shadow-lg hover:bg-green-800 transition">
+                            Send Message
+                        </button>
+                    </form>
+                    <div class="mt-6 flex justify-center">
+                        <a href="https://wa.me/256788230472" class="text-green-700 font-bold flex items-center hover:underline">
+                            <i data-lucide="message-square" class="mr-2"></i> Or Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 border-b border-gray-800 pb-12 mb-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">MMEMSA</h3>
+                    <p class="text-gray-400 leading-relaxed italic">"Unity, Leadership, and Excellence in Medical Service." Uniting Medicare, Mengo Hospital Training School, and ECUREI.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 uppercase text-sm tracking-widest text-green-500">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#institutions" class="hover:text-white transition">Institutions</a></li>
+                        <li><a href="#activities" class="hover:text-white transition">Programs</a></li>
+                        <li><a href="#leadership" class="hover:text-white transition">Executive Cabinet</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 uppercase text-sm tracking-widest text-green-500">Newsletter</h4>
+                    <p class="text-sm text-gray-400 mb-4">Stay updated with our latest activities and medical news.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Email" class="bg-gray-800 border-none rounded-l-lg p-3 w-full outline-none">
+                        <button class="bg-green-600 px-4 rounded-r-lg hover:bg-green-700 transition">Join</button>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2025 MMEMSA. All Rights Reserved.</p>
+                <div class="mt-4 md:mt-0">
+                    Developed with dedication by the MMEMSA Media Team
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed WhatsApp Button -->
+    <a href="https://wa.me/256788230472" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition z-50 flex items-center group">
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 whitespace-nowrap mr-0 group-hover:mr-2">Chat with us</span>
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Smooth Scroll Logic for all internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
